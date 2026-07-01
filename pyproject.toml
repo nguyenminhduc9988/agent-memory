@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-memory"
+version = "0.1.0"
+description = "In-memory + file-based memory system for AI agents with multi-layer architecture"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Minh Duc Nguyen" },
+]
+keywords = ["ai", "agents", "memory", "llm", "python"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/nguyenminhduc9988/agent-memory"
+Repository = "https://github.com/nguyenminhduc9988/agent-memory"
+Issues = "https://github.com/nguyenminhduc9988/agent-memory/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
